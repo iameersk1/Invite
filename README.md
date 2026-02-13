@@ -3,11 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <title>A Special Message ❤️</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
     
     <style>
-        * { box-sizing: border-box; touch-action: none; }
+        * { 
+            box-sizing: border-box; 
+            touch-action: none; 
+        }
         
         body {
             margin: 0;
@@ -20,6 +24,7 @@
             font-family: 'Cairo', sans-serif;
             overflow: hidden;
             text-align: center;
+            min-width: 320px; /* Prevent content being cut off on small screens */
         }
 
         #main-content {
@@ -37,9 +42,21 @@
             justify-content: space-between;
         }
 
-        .fountain-icon { font-size: 45px; margin-bottom: 5px; }
-        h1 { color: #d81b60; font-size: 1.3rem; margin: 8px 0; line-height: 1.4; }
-        p { font-size: 1rem; color: #555; margin: 10px 0; }
+        .fountain-icon { 
+            font-size: 45px; 
+            margin-bottom: 5px; 
+        }
+        h1 { 
+            color: #d81b60; 
+            font-size: 1.3rem; 
+            margin: 8px 0; 
+            line-height: 1.4; 
+        }
+        p { 
+            font-size: 1rem; 
+            color: #555; 
+            margin: 10px 0; 
+        }
 
         /* YES button */
         #yesBtn {
@@ -77,11 +94,14 @@
             font-size: 0.9rem;
             border-radius: 50px;
             font-weight: bold;
-            transition: all 0.15s ease;
+            transition: all 0.2s ease;
             z-index: 5;
         }
 
-        .no-select { -webkit-user-select: none; user-select: none; }
+        .no-select { 
+            -webkit-user-select: none; 
+            user-select: none; 
+        }
     </style>
 </head>
 
@@ -125,7 +145,7 @@
             
             noBtn.style.left = randomX + 'px';
             noBtn.style.top = randomY + 'px';
-            noBtn.style.transform = 'none'; 
+            noBtn.style.transition = "all 0.2s ease";  // Smooth movement
         }
 
         function redirectToWhatsApp() {
